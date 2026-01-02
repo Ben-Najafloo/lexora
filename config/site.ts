@@ -1,6 +1,6 @@
 // config/site.ts
 export const siteConfig = {
-    name: "Usha",
+    name: "Lexora",
     description: "Learn Italian with interactive flashcards and translation exercises",
     url: process.env.NEXT_PUBLIC_APP_URL || "http://localhost:3000",
     ogImage: "/og-image.png",
@@ -9,7 +9,7 @@ export const siteConfig = {
     },
     creator: {
         name: "Behnam Najafloo",
-        url: "https://...",
+        url: "https://behnam.tech",
     },
 };
 

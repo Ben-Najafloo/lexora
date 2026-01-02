@@ -7,15 +7,14 @@ export default function HomePage() {
     <div className="min-h-screen bg-linear-to-br from-indigo-50 via-purple-50 to-pink-50">
       <nav className="container mx-auto px-4 py-6">
         <div className="flex justify-between items-center">
-          <h1 className="text-2xl font-bold text-indigo-900">
-            Italian Dictionary
-          </h1>
+          <h1 className="text-2xl font-bold text-blue-900">Lexora</h1>
+
           <div className="space-x-4">
             <Button variant="ghost" asChild>
-              <Link href="/login">Sign In</Link>
+              <Link href="/login"> Sign In </Link>
             </Button>
             <Button asChild>
-              <Link href="/register">Get Started</Link>
+              <Link href="/register"> Get Started </Link>
             </Button>
           </div>
         </div>
@@ -25,19 +24,15 @@ export default function HomePage() {
         <div className="max-w-4xl mx-auto text-center">
           <h2 className="text-5xl md:text-6xl font-bold text-gray-900 mb-6">
             Learn Italian with
-            <span className="text-indigo-600"> Interactive Flashcards</span>
+            <span className="text-indigo-600"> Interactive Flashcards </span>
           </h2>
-          <p className="text-xl text-gray-600 mb-8 max-w-2xl mx-auto">
-            Master Italian vocabulary through spaced repetition, translation
-            exercises, and personalized learning paths.
-          </p>
 
           <div className="flex flex-col sm:flex-row gap-4 justify-center mb-16">
             <Button size="lg" asChild>
-              <Link href="/register">Start Learning Free</Link>
+              <Link href="/register"> Start Learning Free </Link>
             </Button>
             <Button size="lg" variant="outline" asChild>
-              <Link href="/login">Sign In</Link>
+              <Link href="/login"> Sign In </Link>
             </Button>
           </div>
 
@@ -58,7 +53,7 @@ export default function HomePage() {
                   />
                 </svg>
               </div>
-              <h3 className="text-xl font-semibold mb-2">22,000+ Words</h3>
+              <h3 className="text-xl font-semibold mb-2"> 22,000 + Words </h3>
               <p className="text-gray-600">
                 Comprehensive Italian vocabulary database with difficulty levels
                 and categories
@@ -81,7 +76,7 @@ export default function HomePage() {
                   />
                 </svg>
               </div>
-              <h3 className="text-xl font-semibold mb-2">Smart Learning</h3>
+              <h3 className="text-xl font-semibold mb-2"> Smart Learning </h3>
               <p className="text-gray-600">
                 Spaced repetition algorithm adapts to your progress and learning
                 style
@@ -104,7 +99,7 @@ export default function HomePage() {
                   />
                 </svg>
               </div>
-              <h3 className="text-xl font-semibold mb-2">Track Progress</h3>
+              <h3 className="text-xl font-semibold mb-2"> Track Progress </h3>
               <p className="text-gray-600">
                 Monitor your learning journey with detailed statistics and
                 streaks
